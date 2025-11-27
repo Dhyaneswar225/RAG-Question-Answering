@@ -30,6 +30,12 @@ Backend docs: http://127.0.0.1:8000/docs
 - Ingest documents via upload or paste
 - Ask questions — retrieved passages will be used to generate answers
 
-## Notes
-- First-time runs download models; make sure internet is available.
-- For improved performance, run on a machine with GPU and set `device=0` in generator/embedding if supported.
+## Flow
+Question ➜ Convert to embedding ➜ Search in FAISS ➜ Retrieve similar text ➜ Combine retrieved text + question ➜ LLM generates answer
+
+## Example
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
+

@@ -178,5 +178,345 @@
     "id": 35,
     "text": "Which would you like me to generate first?.",
     "source": "codeplan.txt"
+  },
+  {
+    "id": 36,
+    "text": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.",
+    "source": ""
+  },
+  {
+    "id": 37,
+    "text": "It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.[1]\n\nHigh-profile applications of AI include advanced web search engines (e.g., Google Search); recommendation systems (used by YouTube, Amazon, and Netflix); virtual assistants (e.g., Google Assistant, Siri, and Alexa); autonomous vehicles (e.g., Waymo); generative and creative tools (e.g., language models and AI art); and superhuman play and analysis in strategy games (e.g., chess and Go).",
+    "source": ""
+  },
+  {
+    "id": 38,
+    "text": "However, many AI applications are not perceived as AI: \"A lot of cutting edge AI has filtered into general applications, often without being called AI because once something becomes useful enough and common enough it's not labeled AI anymore.\"[2][3]\n\nVarious subfields of AI research are centered around particular goals and the use of particular tools.",
+    "source": ""
+  },
+  {
+    "id": 39,
+    "text": "The traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, perception, and support for robotics.[a] To reach these goals, AI researchers have adapted and integrated a wide range of techniques, including search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics.[b] AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields.[4] Some companies, such as OpenAI, Google DeepMind and Meta,[5] aim to create artificial general intelligence (AGI)—AI that can complete virtually any cognitive task at least as well as a human.\n\nArtificial intelligence was founded as an academic discipline in 1956,[6] and the field went through multiple cycles of optimism throughout its history,[7][8] followed by periods of disappointment and loss of funding, known as AI winters.[9][10] Funding and interest vastly increased after 2012 when graphics processing units started being used to accelerate neural networks, and deep learning outperformed previous AI techniques.[11] This growth accelerated further after 2017 with the transformer architecture.[12] In the 2020s, an ongoing period of rapid progress in advanced generative AI became known as the AI boom.",
+    "source": ""
+  },
+  {
+    "id": 40,
+    "text": "Generative AI's ability to create and modify content has led to several unintended consequences and harms. Ethical concerns have been raised about AI's long-term effects and potential existential risks, prompting discussions about regulatory policies to ensure the safety and benefits of the technology.\n\nGoals\nThe general problem of simulating (or creating) intelligence has been broken into subproblems. These consist of particular traits or capabilities that researchers expect an intelligent system to display.",
+    "source": ""
+  },
+  {
+    "id": 41,
+    "text": "The traits described below have received the most attention and cover the scope of AI research.[a]\n\nReasoning and problem-solving\nEarly researchers developed algorithms that imitated step-by-step reasoning that humans use when they solve puzzles or make logical deductions.[13] By the late 1980s and 1990s, methods were developed for dealing with uncertain or incomplete information, employing concepts from probability and economics.[14]\n\nMany of these algorithms are insufficient for solving large reasoning problems because they experience a \"combinatorial explosion\": They become exponentially slower as the problems grow.[15] Even humans rarely use the step-by-step deduction that early AI research could model.",
+    "source": ""
+  },
+  {
+    "id": 42,
+    "text": "They solve most of their problems using fast, intuitive judgments.[16] Accurate and efficient reasoning is an unsolved problem.\n\nKnowledge representation\n\nAn ontology represents knowledge as a set of concepts within a domain and the relationships between those concepts.\nKnowledge representation and knowledge engineering[17] allow AI programs to answer questions intelligently and make deductions about real-world facts. Formal knowledge representations are used in content-based indexing and retrieval,[18] scene interpretation,[19] clinical decision support,[20] knowledge discovery (mining \"interesting\" and actionable inferences from large databases),[21] and other areas.[22]\n\nA knowledge base is a body of knowledge represented in a form that can be used by a program.",
+    "source": ""
+  },
+  {
+    "id": 43,
+    "text": "An ontology is the set of objects, relations, concepts, and properties used by a particular domain of knowledge.[23] Knowledge bases need to represent things such as objects, properties, categories, and relations between objects;[24] situations, events, states, and time;[25] causes and effects;[26] knowledge about knowledge (what we know about what other people know);[27] default reasoning (things that humans assume are true until they are told differently and will remain true even when other facts are changing);[28] and many other aspects and domains of knowledge.\n\nAmong the most difficult problems in knowledge representation are the breadth of commonsense knowledge (the set of atomic facts that the average person knows is enormous);[29] and the sub-symbolic form of most commonsense knowledge (much of what people know is not represented as \"facts\" or \"statements\" that they could express verbally).[16] There is also the difficulty of knowledge acquisition, the problem of obtaining knowledge for AI applications.[c].",
+    "source": ""
+  },
+  {
+    "id": 44,
+    "text": "Agile Robots SE\nShare\nShow more options\nFrontend Software Engineer(Working Student) (m/f/d)\nGreater Munich Metropolitan Area · 4 hours ago · 27 people clicked apply\nResponses managed off LinkedIn\n\n\nOn-site\n\nInternship\n\nApply\n\nSave\nSave Frontend Software Engineer(Working Student) (m/f/d) at Agile Robots SE\nSee how you compare to 27 others who clicked apply\nAccess exclusive applicant insights, see jobs where you have the highest chance of hearing back, and more.\n\nTry Premium for €0\nAbout the job\nAbout The Role\n\nWe are looking for a motivated, multi-disciplinary Engineer for a Frontend Software role (Working Student) to join our Robot Group at Agile Robots SE. You will have the opportunity to gain hands-on experience and contribute to the development and maintenance of our web-based Robot HMI.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 45,
+    "text": "You will work closely with our design and development teams to create a user-friendly and responsive product. You will also get hands-on experience with various robots and with an evolving stack of features.\n\nAs an engineer in our team, you will have the opportunity to immerse yourself in a spectrum of state-of-the-art technologies and work with mission-driven, talented colleagues from across the globe.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 46,
+    "text": "If you are passionate about goals-oriented development, learning by doing, and purposeful prototyping, come join us in this opportunity to integrate the newest robotic technologies and bring them closer to the customer.\n\nYour Responsibilities\n\nYou will work on-site in our office in Munich, developing and maintaining our web-based robot programming solution using Vue 3 and Typescript\nCollaborate with a talented team to design the user experience for the Robot HMI.\nImplement best practices for frontend development, including responsive UI, performance optimization, code quality, and testing \nContinuously improve the user experience of our UI to meet the evolving needs of our customers\nIntegrate the Frontend code with different software stack\nCollaborate with other team members and stakeholders\n\nEssential Skills\n\n Strong passion for frontend development and eagerness to learn and grow in the field \n Basic knowledge of modern frontend frameworks such as Vue.js/React/Angular \n Good command of the Unix environment (Ubuntu) and GIT \n Solid understanding of TypeScript /JavaScript languages \n Experience with version control systems and collaborative software development platforms \n Good problem-solving skills \n Fluency in English (written and spoken)\n\nBeneficial Skills\n\n Basic knowledge or usage of C/C++, Python \n Basic knowledge of CI/CD processes to automate build, test, and deployment pipelines.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 47,
+    "text": "Strong understanding of WebGL and its application in web development (e.g. three.js).",
+    "source": "JD.txt"
+  },
+  {
+    "id": 48,
+    "text": "Previous experience with authentication & authorization standards \n Basic robotics knowledge \n Experience working in Agile methodology \n\nWhat we offer\n\nA dynamic high-tech company, combined with financial soundness and world-class investors\nJoin an interdisciplinary, international team with 60+ different nationalities in a collaborative work environment\nLots of development opportunities in the context of our continued growth\nChallenging tasks and impactful projects alongside experts that enable professional and personal growth\nCorporate Benefits Program that covers health, mobility, and learning with 100€ net per month\nModern office facilities with a rooftop terrace overlooking Munich, free drinks & fruits, and regular company events contribute to a good working environment\n\nApply for this job\n\nAbout Us\n\nAgile Robots SE is an international high-tech company based in Munich, Germany with a production site in Kaufbeuren and more than 2300 employees worldwide.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 49,
+    "text": "Our mission is to bridge the gap between artificial intelligence and robotics by developing systems that combine state-of-the-art force-moment-sensing and world-leading image-processing technology. This unique combination of technologies allows us to provide user-friendly and affordable robotic solutions that enable intelligent precision assembly.\n\nThis is made possible by our employees, who bring out the best in each and every day with creativity and enthusiasm. Become part of this team and shape the future of robotics with us!\n\nWe are proud of our diversity and welcome your application regardless of gender and sexual identity, nationality, ethnicity, religion, age, or disability..",
+    "source": "JD.txt"
+  },
+  {
+    "id": 50,
+    "text": "Agile Robots SE\nShare\nShow more options\nFrontend Software Engineer(Working Student) (m/f/d)\nGreater Munich Metropolitan Area · 4 hours ago · 27 people clicked apply\nResponses managed off LinkedIn\n\n\nOn-site\n\nInternship\n\nApply\n\nSave\nSave Frontend Software Engineer(Working Student) (m/f/d) at Agile Robots SE\nSee how you compare to 27 others who clicked apply\nAccess exclusive applicant insights, see jobs where you have the highest chance of hearing back, and more.\n\nTry Premium for €0\nAbout the job\nAbout The Role\n\nWe are looking for a motivated, multi-disciplinary Engineer for a Frontend Software role (Working Student) to join our Robot Group at Agile Robots SE. You will have the opportunity to gain hands-on experience and contribute to the development and maintenance of our web-based Robot HMI.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 51,
+    "text": "You will work closely with our design and development teams to create a user-friendly and responsive product. You will also get hands-on experience with various robots and with an evolving stack of features.\n\nAs an engineer in our team, you will have the opportunity to immerse yourself in a spectrum of state-of-the-art technologies and work with mission-driven, talented colleagues from across the globe.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 52,
+    "text": "If you are passionate about goals-oriented development, learning by doing, and purposeful prototyping, come join us in this opportunity to integrate the newest robotic technologies and bring them closer to the customer.\n\nYour Responsibilities\n\nYou will work on-site in our office in Munich, developing and maintaining our web-based robot programming solution using Vue 3 and Typescript\nCollaborate with a talented team to design the user experience for the Robot HMI.\nImplement best practices for frontend development, including responsive UI, performance optimization, code quality, and testing \nContinuously improve the user experience of our UI to meet the evolving needs of our customers\nIntegrate the Frontend code with different software stack\nCollaborate with other team members and stakeholders\n\nEssential Skills\n\n Strong passion for frontend development and eagerness to learn and grow in the field \n Basic knowledge of modern frontend frameworks such as Vue.js/React/Angular \n Good command of the Unix environment (Ubuntu) and GIT \n Solid understanding of TypeScript /JavaScript languages \n Experience with version control systems and collaborative software development platforms \n Good problem-solving skills \n Fluency in English (written and spoken)\n\nBeneficial Skills\n\n Basic knowledge or usage of C/C++, Python \n Basic knowledge of CI/CD processes to automate build, test, and deployment pipelines.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 53,
+    "text": "Strong understanding of WebGL and its application in web development (e.g. three.js).",
+    "source": "JD.txt"
+  },
+  {
+    "id": 54,
+    "text": "Previous experience with authentication & authorization standards \n Basic robotics knowledge \n Experience working in Agile methodology \n\nWhat we offer\n\nA dynamic high-tech company, combined with financial soundness and world-class investors\nJoin an interdisciplinary, international team with 60+ different nationalities in a collaborative work environment\nLots of development opportunities in the context of our continued growth\nChallenging tasks and impactful projects alongside experts that enable professional and personal growth\nCorporate Benefits Program that covers health, mobility, and learning with 100€ net per month\nModern office facilities with a rooftop terrace overlooking Munich, free drinks & fruits, and regular company events contribute to a good working environment\n\nApply for this job\n\nAbout Us\n\nAgile Robots SE is an international high-tech company based in Munich, Germany with a production site in Kaufbeuren and more than 2300 employees worldwide.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 55,
+    "text": "Our mission is to bridge the gap between artificial intelligence and robotics by developing systems that combine state-of-the-art force-moment-sensing and world-leading image-processing technology. This unique combination of technologies allows us to provide user-friendly and affordable robotic solutions that enable intelligent precision assembly.\n\nThis is made possible by our employees, who bring out the best in each and every day with creativity and enthusiasm. Become part of this team and shape the future of robotics with us!\n\nWe are proud of our diversity and welcome your application regardless of gender and sexual identity, nationality, ethnicity, religion, age, or disability..",
+    "source": "JD.txt"
+  },
+  {
+    "id": 56,
+    "text": "Agile Robots SE\nShare\nShow more options\nFrontend Software Engineer(Working Student) (m/f/d)\nGreater Munich Metropolitan Area · 4 hours ago · 27 people clicked apply\nResponses managed off LinkedIn\n\n\nOn-site\n\nInternship\n\nApply\n\nSave\nSave Frontend Software Engineer(Working Student) (m/f/d) at Agile Robots SE\nSee how you compare to 27 others who clicked apply\nAccess exclusive applicant insights, see jobs where you have the highest chance of hearing back, and more.\n\nTry Premium for €0\nAbout the job\nAbout The Role\n\nWe are looking for a motivated, multi-disciplinary Engineer for a Frontend Software role (Working Student) to join our Robot Group at Agile Robots SE. You will have the opportunity to gain hands-on experience and contribute to the development and maintenance of our web-based Robot HMI.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 57,
+    "text": "You will work closely with our design and development teams to create a user-friendly and responsive product. You will also get hands-on experience with various robots and with an evolving stack of features.\n\nAs an engineer in our team, you will have the opportunity to immerse yourself in a spectrum of state-of-the-art technologies and work with mission-driven, talented colleagues from across the globe.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 58,
+    "text": "If you are passionate about goals-oriented development, learning by doing, and purposeful prototyping, come join us in this opportunity to integrate the newest robotic technologies and bring them closer to the customer.\n\nYour Responsibilities\n\nYou will work on-site in our office in Munich, developing and maintaining our web-based robot programming solution using Vue 3 and Typescript\nCollaborate with a talented team to design the user experience for the Robot HMI.\nImplement best practices for frontend development, including responsive UI, performance optimization, code quality, and testing \nContinuously improve the user experience of our UI to meet the evolving needs of our customers\nIntegrate the Frontend code with different software stack\nCollaborate with other team members and stakeholders\n\nEssential Skills\n\n Strong passion for frontend development and eagerness to learn and grow in the field \n Basic knowledge of modern frontend frameworks such as Vue.js/React/Angular \n Good command of the Unix environment (Ubuntu) and GIT \n Solid understanding of TypeScript /JavaScript languages \n Experience with version control systems and collaborative software development platforms \n Good problem-solving skills \n Fluency in English (written and spoken)\n\nBeneficial Skills\n\n Basic knowledge or usage of C/C++, Python \n Basic knowledge of CI/CD processes to automate build, test, and deployment pipelines.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 59,
+    "text": "Strong understanding of WebGL and its application in web development (e.g. three.js).",
+    "source": "JD.txt"
+  },
+  {
+    "id": 60,
+    "text": "Previous experience with authentication & authorization standards \n Basic robotics knowledge \n Experience working in Agile methodology \n\nWhat we offer\n\nA dynamic high-tech company, combined with financial soundness and world-class investors\nJoin an interdisciplinary, international team with 60+ different nationalities in a collaborative work environment\nLots of development opportunities in the context of our continued growth\nChallenging tasks and impactful projects alongside experts that enable professional and personal growth\nCorporate Benefits Program that covers health, mobility, and learning with 100€ net per month\nModern office facilities with a rooftop terrace overlooking Munich, free drinks & fruits, and regular company events contribute to a good working environment\n\nApply for this job\n\nAbout Us\n\nAgile Robots SE is an international high-tech company based in Munich, Germany with a production site in Kaufbeuren and more than 2300 employees worldwide.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 61,
+    "text": "Our mission is to bridge the gap between artificial intelligence and robotics by developing systems that combine state-of-the-art force-moment-sensing and world-leading image-processing technology. This unique combination of technologies allows us to provide user-friendly and affordable robotic solutions that enable intelligent precision assembly.\n\nThis is made possible by our employees, who bring out the best in each and every day with creativity and enthusiasm. Become part of this team and shape the future of robotics with us!\n\nWe are proud of our diversity and welcome your application regardless of gender and sexual identity, nationality, ethnicity, religion, age, or disability..",
+    "source": "JD.txt"
+  },
+  {
+    "id": 62,
+    "text": "Agile Robots SE\nShare\nShow more options\nFrontend Software Engineer(Working Student) (m/f/d)\nGreater Munich Metropolitan Area · 4 hours ago · 27 people clicked apply\nResponses managed off LinkedIn\n\n\nOn-site\n\nInternship\n\nApply\n\nSave\nSave Frontend Software Engineer(Working Student) (m/f/d) at Agile Robots SE\nSee how you compare to 27 others who clicked apply\nAccess exclusive applicant insights, see jobs where you have the highest chance of hearing back, and more.\n\nTry Premium for €0\nAbout the job\nAbout The Role\n\nWe are looking for a motivated, multi-disciplinary Engineer for a Frontend Software role (Working Student) to join our Robot Group at Agile Robots SE. You will have the opportunity to gain hands-on experience and contribute to the development and maintenance of our web-based Robot HMI.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 63,
+    "text": "You will work closely with our design and development teams to create a user-friendly and responsive product. You will also get hands-on experience with various robots and with an evolving stack of features.\n\nAs an engineer in our team, you will have the opportunity to immerse yourself in a spectrum of state-of-the-art technologies and work with mission-driven, talented colleagues from across the globe.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 64,
+    "text": "If you are passionate about goals-oriented development, learning by doing, and purposeful prototyping, come join us in this opportunity to integrate the newest robotic technologies and bring them closer to the customer.\n\nYour Responsibilities\n\nYou will work on-site in our office in Munich, developing and maintaining our web-based robot programming solution using Vue 3 and Typescript\nCollaborate with a talented team to design the user experience for the Robot HMI.\nImplement best practices for frontend development, including responsive UI, performance optimization, code quality, and testing \nContinuously improve the user experience of our UI to meet the evolving needs of our customers\nIntegrate the Frontend code with different software stack\nCollaborate with other team members and stakeholders\n\nEssential Skills\n\n Strong passion for frontend development and eagerness to learn and grow in the field \n Basic knowledge of modern frontend frameworks such as Vue.js/React/Angular \n Good command of the Unix environment (Ubuntu) and GIT \n Solid understanding of TypeScript /JavaScript languages \n Experience with version control systems and collaborative software development platforms \n Good problem-solving skills \n Fluency in English (written and spoken)\n\nBeneficial Skills\n\n Basic knowledge or usage of C/C++, Python \n Basic knowledge of CI/CD processes to automate build, test, and deployment pipelines.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 65,
+    "text": "Strong understanding of WebGL and its application in web development (e.g. three.js).",
+    "source": "JD.txt"
+  },
+  {
+    "id": 66,
+    "text": "Previous experience with authentication & authorization standards \n Basic robotics knowledge \n Experience working in Agile methodology \n\nWhat we offer\n\nA dynamic high-tech company, combined with financial soundness and world-class investors\nJoin an interdisciplinary, international team with 60+ different nationalities in a collaborative work environment\nLots of development opportunities in the context of our continued growth\nChallenging tasks and impactful projects alongside experts that enable professional and personal growth\nCorporate Benefits Program that covers health, mobility, and learning with 100€ net per month\nModern office facilities with a rooftop terrace overlooking Munich, free drinks & fruits, and regular company events contribute to a good working environment\n\nApply for this job\n\nAbout Us\n\nAgile Robots SE is an international high-tech company based in Munich, Germany with a production site in Kaufbeuren and more than 2300 employees worldwide.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 67,
+    "text": "Our mission is to bridge the gap between artificial intelligence and robotics by developing systems that combine state-of-the-art force-moment-sensing and world-leading image-processing technology. This unique combination of technologies allows us to provide user-friendly and affordable robotic solutions that enable intelligent precision assembly.\n\nThis is made possible by our employees, who bring out the best in each and every day with creativity and enthusiasm. Become part of this team and shape the future of robotics with us!\n\nWe are proud of our diversity and welcome your application regardless of gender and sexual identity, nationality, ethnicity, religion, age, or disability..",
+    "source": "JD.txt"
+  },
+  {
+    "id": 68,
+    "text": "Agile Robots SE\nShare\nShow more options\nFrontend Software Engineer(Working Student) (m/f/d)\nGreater Munich Metropolitan Area · 4 hours ago · 27 people clicked apply\nResponses managed off LinkedIn\n\n\nOn-site\n\nInternship\n\nApply\n\nSave\nSave Frontend Software Engineer(Working Student) (m/f/d) at Agile Robots SE\nSee how you compare to 27 others who clicked apply\nAccess exclusive applicant insights, see jobs where you have the highest chance of hearing back, and more.\n\nTry Premium for €0\nAbout the job\nAbout The Role\n\nWe are looking for a motivated, multi-disciplinary Engineer for a Frontend Software role (Working Student) to join our Robot Group at Agile Robots SE. You will have the opportunity to gain hands-on experience and contribute to the development and maintenance of our web-based Robot HMI.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 69,
+    "text": "You will work closely with our design and development teams to create a user-friendly and responsive product. You will also get hands-on experience with various robots and with an evolving stack of features.\n\nAs an engineer in our team, you will have the opportunity to immerse yourself in a spectrum of state-of-the-art technologies and work with mission-driven, talented colleagues from across the globe.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 70,
+    "text": "If you are passionate about goals-oriented development, learning by doing, and purposeful prototyping, come join us in this opportunity to integrate the newest robotic technologies and bring them closer to the customer.\n\nYour Responsibilities\n\nYou will work on-site in our office in Munich, developing and maintaining our web-based robot programming solution using Vue 3 and Typescript\nCollaborate with a talented team to design the user experience for the Robot HMI.\nImplement best practices for frontend development, including responsive UI, performance optimization, code quality, and testing \nContinuously improve the user experience of our UI to meet the evolving needs of our customers\nIntegrate the Frontend code with different software stack\nCollaborate with other team members and stakeholders\n\nEssential Skills\n\n Strong passion for frontend development and eagerness to learn and grow in the field \n Basic knowledge of modern frontend frameworks such as Vue.js/React/Angular \n Good command of the Unix environment (Ubuntu) and GIT \n Solid understanding of TypeScript /JavaScript languages \n Experience with version control systems and collaborative software development platforms \n Good problem-solving skills \n Fluency in English (written and spoken)\n\nBeneficial Skills\n\n Basic knowledge or usage of C/C++, Python \n Basic knowledge of CI/CD processes to automate build, test, and deployment pipelines.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 71,
+    "text": "Strong understanding of WebGL and its application in web development (e.g. three.js).",
+    "source": "JD.txt"
+  },
+  {
+    "id": 72,
+    "text": "Previous experience with authentication & authorization standards \n Basic robotics knowledge \n Experience working in Agile methodology \n\nWhat we offer\n\nA dynamic high-tech company, combined with financial soundness and world-class investors\nJoin an interdisciplinary, international team with 60+ different nationalities in a collaborative work environment\nLots of development opportunities in the context of our continued growth\nChallenging tasks and impactful projects alongside experts that enable professional and personal growth\nCorporate Benefits Program that covers health, mobility, and learning with 100€ net per month\nModern office facilities with a rooftop terrace overlooking Munich, free drinks & fruits, and regular company events contribute to a good working environment\n\nApply for this job\n\nAbout Us\n\nAgile Robots SE is an international high-tech company based in Munich, Germany with a production site in Kaufbeuren and more than 2300 employees worldwide.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 73,
+    "text": "Our mission is to bridge the gap between artificial intelligence and robotics by developing systems that combine state-of-the-art force-moment-sensing and world-leading image-processing technology. This unique combination of technologies allows us to provide user-friendly and affordable robotic solutions that enable intelligent precision assembly.\n\nThis is made possible by our employees, who bring out the best in each and every day with creativity and enthusiasm. Become part of this team and shape the future of robotics with us!\n\nWe are proud of our diversity and welcome your application regardless of gender and sexual identity, nationality, ethnicity, religion, age, or disability..",
+    "source": "JD.txt"
+  },
+  {
+    "id": 74,
+    "text": "Agile Robots SE\nShare\nShow more options\nFrontend Software Engineer(Working Student) (m/f/d)\nGreater Munich Metropolitan Area · 4 hours ago · 27 people clicked apply\nResponses managed off LinkedIn\n\n\nOn-site\n\nInternship\n\nApply\n\nSave\nSave Frontend Software Engineer(Working Student) (m/f/d) at Agile Robots SE\nSee how you compare to 27 others who clicked apply\nAccess exclusive applicant insights, see jobs where you have the highest chance of hearing back, and more.\n\nTry Premium for €0\nAbout the job\nAbout The Role\n\nWe are looking for a motivated, multi-disciplinary Engineer for a Frontend Software role (Working Student) to join our Robot Group at Agile Robots SE. You will have the opportunity to gain hands-on experience and contribute to the development and maintenance of our web-based Robot HMI.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 75,
+    "text": "You will work closely with our design and development teams to create a user-friendly and responsive product. You will also get hands-on experience with various robots and with an evolving stack of features.\n\nAs an engineer in our team, you will have the opportunity to immerse yourself in a spectrum of state-of-the-art technologies and work with mission-driven, talented colleagues from across the globe.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 76,
+    "text": "If you are passionate about goals-oriented development, learning by doing, and purposeful prototyping, come join us in this opportunity to integrate the newest robotic technologies and bring them closer to the customer.\n\nYour Responsibilities\n\nYou will work on-site in our office in Munich, developing and maintaining our web-based robot programming solution using Vue 3 and Typescript\nCollaborate with a talented team to design the user experience for the Robot HMI.\nImplement best practices for frontend development, including responsive UI, performance optimization, code quality, and testing \nContinuously improve the user experience of our UI to meet the evolving needs of our customers\nIntegrate the Frontend code with different software stack\nCollaborate with other team members and stakeholders\n\nEssential Skills\n\n Strong passion for frontend development and eagerness to learn and grow in the field \n Basic knowledge of modern frontend frameworks such as Vue.js/React/Angular \n Good command of the Unix environment (Ubuntu) and GIT \n Solid understanding of TypeScript /JavaScript languages \n Experience with version control systems and collaborative software development platforms \n Good problem-solving skills \n Fluency in English (written and spoken)\n\nBeneficial Skills\n\n Basic knowledge or usage of C/C++, Python \n Basic knowledge of CI/CD processes to automate build, test, and deployment pipelines.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 77,
+    "text": "Strong understanding of WebGL and its application in web development (e.g. three.js).",
+    "source": "JD.txt"
+  },
+  {
+    "id": 78,
+    "text": "Previous experience with authentication & authorization standards \n Basic robotics knowledge \n Experience working in Agile methodology \n\nWhat we offer\n\nA dynamic high-tech company, combined with financial soundness and world-class investors\nJoin an interdisciplinary, international team with 60+ different nationalities in a collaborative work environment\nLots of development opportunities in the context of our continued growth\nChallenging tasks and impactful projects alongside experts that enable professional and personal growth\nCorporate Benefits Program that covers health, mobility, and learning with 100€ net per month\nModern office facilities with a rooftop terrace overlooking Munich, free drinks & fruits, and regular company events contribute to a good working environment\n\nApply for this job\n\nAbout Us\n\nAgile Robots SE is an international high-tech company based in Munich, Germany with a production site in Kaufbeuren and more than 2300 employees worldwide.",
+    "source": "JD.txt"
+  },
+  {
+    "id": 79,
+    "text": "Our mission is to bridge the gap between artificial intelligence and robotics by developing systems that combine state-of-the-art force-moment-sensing and world-leading image-processing technology. This unique combination of technologies allows us to provide user-friendly and affordable robotic solutions that enable intelligent precision assembly.\n\nThis is made possible by our employees, who bring out the best in each and every day with creativity and enthusiasm. Become part of this team and shape the future of robotics with us!\n\nWe are proud of our diversity and welcome your application regardless of gender and sexual identity, nationality, ethnicity, religion, age, or disability..",
+    "source": "JD.txt"
+  },
+  {
+    "id": 80,
+    "text": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.",
+    "source": ""
+  },
+  {
+    "id": 81,
+    "text": "It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.[1]\n\nHigh-profile applications of AI include advanced web search engines (e.g., Google Search); recommendation systems (used by YouTube, Amazon, and Netflix); virtual assistants (e.g., Google Assistant, Siri, and Alexa); autonomous vehicles (e.g., Waymo); generative and creative tools (e.g., language models and AI art); and superhuman play and analysis in strategy games (e.g., chess and Go).",
+    "source": ""
+  },
+  {
+    "id": 82,
+    "text": "However, many AI applications are not perceived as AI: \"A lot of cutting edge AI has filtered into general applications, often without being called AI because once something becomes useful enough and common enough it's not labeled AI anymore.\"[2][3]\n\nVarious subfields of AI research are centered around particular goals and the use of particular tools.",
+    "source": ""
+  },
+  {
+    "id": 83,
+    "text": "The traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, perception, and support for robotics.[a] To reach these goals, AI researchers have adapted and integrated a wide range of techniques, including search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics.[b] AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields.[4] Some companies, such as OpenAI, Google DeepMind and Meta,[5] aim to create artificial general intelligence (AGI)—AI that can complete virtually any cognitive task at least as well as a human.\n\nArtificial intelligence was founded as an academic discipline in 1956,[6] and the field went through multiple cycles of optimism throughout its history,[7][8] followed by periods of disappointment and loss of funding, known as AI winters.[9][10] Funding and interest vastly increased after 2012 when graphics processing units started being used to accelerate neural networks, and deep learning outperformed previous AI techniques.[11] This growth accelerated further after 2017 with the transformer architecture.[12] In the 2020s, an ongoing period of rapid progress in advanced generative AI became known as the AI boom.",
+    "source": ""
+  },
+  {
+    "id": 84,
+    "text": "Generative AI's ability to create and modify content has led to several unintended consequences and harms. Ethical concerns have been raised about AI's long-term effects and potential existential risks, prompting discussions about regulatory policies to ensure the safety and benefits of the technology.\n\nGoals\nThe general problem of simulating (or creating) intelligence has been broken into subproblems. These consist of particular traits or capabilities that researchers expect an intelligent system to display.",
+    "source": ""
+  },
+  {
+    "id": 85,
+    "text": "The traits described below have received the most attention and cover the scope of AI research.[a]\n\nReasoning and problem-solving\nEarly researchers developed algorithms that imitated step-by-step reasoning that humans use when they solve puzzles or make logical deductions.[13] By the late 1980s and 1990s, methods were developed for dealing with uncertain or incomplete information, employing concepts from probability and economics.[14]\n\nMany of these algorithms are insufficient for solving large reasoning problems because they experience a \"combinatorial explosion\": They become exponentially slower as the problems grow.[15] Even humans rarely use the step-by-step deduction that early AI research could model.",
+    "source": ""
+  },
+  {
+    "id": 86,
+    "text": "They solve most of their problems using fast, intuitive judgments.[16] Accurate and efficient reasoning is an unsolved problem.\n\nKnowledge representation\n\nAn ontology represents knowledge as a set of concepts within a domain and the relationships between those concepts.\nKnowledge representation and knowledge engineering[17] allow AI programs to answer questions intelligently and make deductions about real-world facts. Formal knowledge representations are used in content-based indexing and retrieval,[18] scene interpretation,[19] clinical decision support,[20] knowledge discovery (mining \"interesting\" and actionable inferences from large databases),[21] and other areas.[22]\n\nA knowledge base is a body of knowledge represented in a form that can be used by a program.",
+    "source": ""
+  },
+  {
+    "id": 87,
+    "text": "An ontology is the set of objects, relations, concepts, and properties used by a particular domain of knowledge.[23] Knowledge bases need to represent things such as objects, properties, categories, and relations between objects;[24] situations, events, states, and time;[25] causes and effects;[26] knowledge about knowledge (what we know about what other people know);[27] default reasoning (things that humans assume are true until they are told differently and will remain true even when other facts are changing);[28] and many other aspects and domains of knowledge.\n\nAmong the most difficult problems in knowledge representation are the breadth of commonsense knowledge (the set of atomic facts that the average person knows is enormous);[29] and the sub-symbolic form of most commonsense knowledge (much of what people know is not represented as \"facts\" or \"statements\" that they could express verbally).[16] There is also the difficulty of knowledge acquisition, the problem of obtaining knowledge for AI applications.[c].",
+    "source": ""
+  },
+  {
+    "id": 88,
+    "text": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.",
+    "source": ""
+  },
+  {
+    "id": 89,
+    "text": "It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.[1]\n\nHigh-profile applications of AI include advanced web search engines (e.g., Google Search); recommendation systems (used by YouTube, Amazon, and Netflix); virtual assistants (e.g., Google Assistant, Siri, and Alexa); autonomous vehicles (e.g., Waymo); generative and creative tools (e.g., language models and AI art); and superhuman play and analysis in strategy games (e.g., chess and Go).",
+    "source": ""
+  },
+  {
+    "id": 90,
+    "text": "However, many AI applications are not perceived as AI: \"A lot of cutting edge AI has filtered into general applications, often without being called AI because once something becomes useful enough and common enough it's not labeled AI anymore.\"[2][3]\n\nVarious subfields of AI research are centered around particular goals and the use of particular tools.",
+    "source": ""
+  },
+  {
+    "id": 91,
+    "text": "The traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, perception, and support for robotics.[a] To reach these goals, AI researchers have adapted and integrated a wide range of techniques, including search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics.[b] AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields.[4] Some companies, such as OpenAI, Google DeepMind and Meta,[5] aim to create artificial general intelligence (AGI)—AI that can complete virtually any cognitive task at least as well as a human.\n\nArtificial intelligence was founded as an academic discipline in 1956,[6] and the field went through multiple cycles of optimism throughout its history,[7][8] followed by periods of disappointment and loss of funding, known as AI winters.[9][10] Funding and interest vastly increased after 2012 when graphics processing units started being used to accelerate neural networks, and deep learning outperformed previous AI techniques.[11] This growth accelerated further after 2017 with the transformer architecture.[12] In the 2020s, an ongoing period of rapid progress in advanced generative AI became known as the AI boom.",
+    "source": ""
+  },
+  {
+    "id": 92,
+    "text": "Generative AI's ability to create and modify content has led to several unintended consequences and harms. Ethical concerns have been raised about AI's long-term effects and potential existential risks, prompting discussions about regulatory policies to ensure the safety and benefits of the technology.\n\nGoals\nThe general problem of simulating (or creating) intelligence has been broken into subproblems. These consist of particular traits or capabilities that researchers expect an intelligent system to display.",
+    "source": ""
+  },
+  {
+    "id": 93,
+    "text": "The traits described below have received the most attention and cover the scope of AI research.[a]\n\nReasoning and problem-solving\nEarly researchers developed algorithms that imitated step-by-step reasoning that humans use when they solve puzzles or make logical deductions.[13] By the late 1980s and 1990s, methods were developed for dealing with uncertain or incomplete information, employing concepts from probability and economics.[14]\n\nMany of these algorithms are insufficient for solving large reasoning problems because they experience a \"combinatorial explosion\": They become exponentially slower as the problems grow.[15] Even humans rarely use the step-by-step deduction that early AI research could model.",
+    "source": ""
+  },
+  {
+    "id": 94,
+    "text": "They solve most of their problems using fast, intuitive judgments.[16] Accurate and efficient reasoning is an unsolved problem.\n\nKnowledge representation\n\nAn ontology represents knowledge as a set of concepts within a domain and the relationships between those concepts.\nKnowledge representation and knowledge engineering[17] allow AI programs to answer questions intelligently and make deductions about real-world facts. Formal knowledge representations are used in content-based indexing and retrieval,[18] scene interpretation,[19] clinical decision support,[20] knowledge discovery (mining \"interesting\" and actionable inferences from large databases),[21] and other areas.[22]\n\nA knowledge base is a body of knowledge represented in a form that can be used by a program.",
+    "source": ""
+  },
+  {
+    "id": 95,
+    "text": "An ontology is the set of objects, relations, concepts, and properties used by a particular domain of knowledge.[23] Knowledge bases need to represent things such as objects, properties, categories, and relations between objects;[24] situations, events, states, and time;[25] causes and effects;[26] knowledge about knowledge (what we know about what other people know);[27] default reasoning (things that humans assume are true until they are told differently and will remain true even when other facts are changing);[28] and many other aspects and domains of knowledge.\n\nAmong the most difficult problems in knowledge representation are the breadth of commonsense knowledge (the set of atomic facts that the average person knows is enormous);[29] and the sub-symbolic form of most commonsense knowledge (much of what people know is not represented as \"facts\" or \"statements\" that they could express verbally).[16] There is also the difficulty of knowledge acquisition, the problem of obtaining knowledge for AI applications.[c].",
+    "source": ""
+  },
+  {
+    "id": 96,
+    "text": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.",
+    "source": ""
+  },
+  {
+    "id": 97,
+    "text": "It is a field of research in computer science that develops and studies methods and software that enable machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.[1]\n\nHigh-profile applications of AI include advanced web search engines (e.g., Google Search); recommendation systems (used by YouTube, Amazon, and Netflix); virtual assistants (e.g., Google Assistant, Siri, and Alexa); autonomous vehicles (e.g., Waymo); generative and creative tools (e.g., language models and AI art); and superhuman play and analysis in strategy games (e.g., chess and Go).",
+    "source": ""
+  },
+  {
+    "id": 98,
+    "text": "However, many AI applications are not perceived as AI: \"A lot of cutting edge AI has filtered into general applications, often without being called AI because once something becomes useful enough and common enough it's not labeled AI anymore.\"[2][3]\n\nVarious subfields of AI research are centered around particular goals and the use of particular tools.",
+    "source": ""
+  },
+  {
+    "id": 99,
+    "text": "The traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, perception, and support for robotics.[a] To reach these goals, AI researchers have adapted and integrated a wide range of techniques, including search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics.[b] AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields.[4] Some companies, such as OpenAI, Google DeepMind and Meta,[5] aim to create artificial general intelligence (AGI)—AI that can complete virtually any cognitive task at least as well as a human.\n\nArtificial intelligence was founded as an academic discipline in 1956,[6] and the field went through multiple cycles of optimism throughout its history,[7][8] followed by periods of disappointment and loss of funding, known as AI winters.[9][10] Funding and interest vastly increased after 2012 when graphics processing units started being used to accelerate neural networks, and deep learning outperformed previous AI techniques.[11] This growth accelerated further after 2017 with the transformer architecture.[12] In the 2020s, an ongoing period of rapid progress in advanced generative AI became known as the AI boom.",
+    "source": ""
+  },
+  {
+    "id": 100,
+    "text": "Generative AI's ability to create and modify content has led to several unintended consequences and harms. Ethical concerns have been raised about AI's long-term effects and potential existential risks, prompting discussions about regulatory policies to ensure the safety and benefits of the technology.\n\nGoals\nThe general problem of simulating (or creating) intelligence has been broken into subproblems. These consist of particular traits or capabilities that researchers expect an intelligent system to display.",
+    "source": ""
+  },
+  {
+    "id": 101,
+    "text": "The traits described below have received the most attention and cover the scope of AI research.[a]\n\nReasoning and problem-solving\nEarly researchers developed algorithms that imitated step-by-step reasoning that humans use when they solve puzzles or make logical deductions.[13] By the late 1980s and 1990s, methods were developed for dealing with uncertain or incomplete information, employing concepts from probability and economics.[14]\n\nMany of these algorithms are insufficient for solving large reasoning problems because they experience a \"combinatorial explosion\": They become exponentially slower as the problems grow.[15] Even humans rarely use the step-by-step deduction that early AI research could model.",
+    "source": ""
+  },
+  {
+    "id": 102,
+    "text": "They solve most of their problems using fast, intuitive judgments.[16] Accurate and efficient reasoning is an unsolved problem.\n\nKnowledge representation\n\nAn ontology represents knowledge as a set of concepts within a domain and the relationships between those concepts.\nKnowledge representation and knowledge engineering[17] allow AI programs to answer questions intelligently and make deductions about real-world facts. Formal knowledge representations are used in content-based indexing and retrieval,[18] scene interpretation,[19] clinical decision support,[20] knowledge discovery (mining \"interesting\" and actionable inferences from large databases),[21] and other areas.[22]\n\nA knowledge base is a body of knowledge represented in a form that can be used by a program.",
+    "source": ""
+  },
+  {
+    "id": 103,
+    "text": "An ontology is the set of objects, relations, concepts, and properties used by a particular domain of knowledge.[23] Knowledge bases need to represent things such as objects, properties, categories, and relations between objects;[24] situations, events, states, and time;[25] causes and effects;[26] knowledge about knowledge (what we know about what other people know);[27] default reasoning (things that humans assume are true until they are told differently and will remain true even when other facts are changing);[28] and many other aspects and domains of knowledge.\n\nAmong the most difficult problems in knowledge representation are the breadth of commonsense knowledge (the set of atomic facts that the average person knows is enormous);[29] and the sub-symbolic form of most commonsense knowledge (much of what people know is not represented as \"facts\" or \"statements\" that they could express verbally).[16] There is also the difficulty of knowledge acquisition, the problem of obtaining knowledge for AI applications.[c].",
+    "source": ""
   }
 ]

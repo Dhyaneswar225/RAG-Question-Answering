@@ -15,26 +15,19 @@ REBUILD_URL = f"{API_URL}/rebuild"
 DEMO_IMAGE_PATH = "/mnt/data/262b74ed-4027-4ece-b38b-9302b35a0f9d.png"
 
 st.set_page_config(page_title="RAG QA (FastAPI + Streamlit)", layout="wide")
-st.title("🔎 RAG Question Answering (BERT / RoBERTa style pipeline)")
+st.title("🔎 RAG Question Answering")
 
 with st.sidebar:
     st.header("⚙️ Settings")
     top_k = st.slider("Retriever: top_k", 1, 10, 5)
     max_len = st.slider("Generator: max tokens", 32, 512, 128)
     min_len = st.slider("Generator: min tokens", 8, 32, 10)
-    st.markdown("---")
-    st.markdown("Demo preview image:")
-    if os.path.exists(DEMO_IMAGE_PATH):
-        st.image(Image.open(DEMO_IMAGE_PATH), use_column_width=True)
-    else:
-        st.info("Demo image not found locally.")
 
-st.subheader("Index status")
+
 try:
     r = requests.get(STATUS_URL, timeout=5)
     if r.ok:
         status = r.json()
-        st.write(status)
     else:
         st.write({"error": "Could not fetch status"})
 except Exception as e:
